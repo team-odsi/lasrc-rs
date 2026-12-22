@@ -25,7 +25,7 @@ dev = [
     "moto[s3]>=5.2.6",
     "mypy>=2.4.0",
     "pytest>=9.1.1",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "rumdl>=0.4.0",
     "types-rasterio>=1.5.2.20261122 ; python_full_version >= '3.12'",
 ]
